@@ -63,12 +63,11 @@ npm run dev
 
 ### 2. Mobile app
 
-`react-native-sweet-alert` is used by the guidance screens but missing from `package.json`, so install it as well. Use version 3.5.0, because version 4 needs a newer React Native:
+Build with JDK 11. `react-native-image-picker` and `react-native-sweet-alert` are pinned to versions that work with React Native 0.70 and Android SDK 31, so keep them when you update packages.
 
 ```bash
 cd frontend
 npm install
-npm install react-native-sweet-alert@3.5.0
 npm run android
 ```
 
