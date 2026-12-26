@@ -21,6 +21,14 @@ A mobile app prototype for the UN goal of *Zero Hunger*. It lets people offer do
 
 **Current state:** the screens and the API were built side by side and are not connected yet. The forms validate input and move between screens, but do not save to the database. Sign-in checks only that the fields are filled in.
 
+## Screenshots
+
+| Welcome | Donations | Add a workshop | Add a workshop category |
+|---|---|---|---|
+| <img src="docs/images/welcome.png" width="200" alt="Welcome screen with a Get Started button"> | <img src="docs/images/donations.png" width="200" alt="Donation screen with cash and item options"> | <img src="docs/images/add-workshop.png" width="200" alt="Workshop form with name, category, description and video"> | <img src="docs/images/add-workshop-category.png" width="200" alt="Workshop category form with code, name and image"> |
+
+The workshop screens are not linked from the menu yet.
+
 ## Tech stack
 
 - **Mobile:** React Native 0.70, React Navigation, NativeBase
@@ -55,12 +63,12 @@ npm run dev
 
 ### 2. Mobile app
 
-`react-native-sweet-alert` is used by the guidance screens but missing from `package.json`, so install it as well:
+`react-native-sweet-alert` is used by the guidance screens but missing from `package.json`, so install it as well. Use version 3.5.0, because version 4 needs a newer React Native:
 
 ```bash
 cd frontend
 npm install
-npm install react-native-sweet-alert
+npm install react-native-sweet-alert@3.5.0
 npm run android
 ```
 
